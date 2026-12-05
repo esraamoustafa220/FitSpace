@@ -1,0 +1,1278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>FitSpace</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/all.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-[#0B1020] text-white">
+    <!-- Header Section -->
+    <header
+      class="w-full bg-[#0B1020]/90 border-b border-white/10 fixed top-0 left-0 z-50"
+    >
+      <div class="header-container max-w-7xl mx-auto">
+        <div
+          class="header-parent h-20 px-5 lg:px-8 flex justify-between items-center"
+        >
+          <div class="header-left flex items-center">
+            <div class="logo flex justify-center items-center gap-2">
+              <div
+                class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#5267F5] to-[#9865F5] flex justify-center items-center"
+              >
+                <i class="fa-solid fa-dumbbell text-white text-lg"></i>
+              </div>
+              <a
+                href="#"
+                class="text-2xl md:text-3xl font-extrabold text-white"
+              >
+                Fit
+                <span
+                  class="bg-gradient-to-r from-[#5267F5] to-[#9865F5] bg-clip-text text-transparent"
+                  >space</span
+                ></a
+              >
+
+              <span
+                class="hidden sm:block text-xs bg-[#5267F5]/10 text-[#A9B4FF] border border-[#5267F5]/20 px-3 py-1 rounded-full font-medium"
+              >
+                Fitness & Wellness
+              </span>
+            </div>
+            <!-- logo -->
+          </div>
+          <!-- header-left -->
+
+          <!-- on mobile/tablet this becomes a dropdown list under the header, on large screens it's the normal nav -->
+          <div
+            id="mobile-menu"
+            class="header-center hidden lg:block absolute lg:static top-20 left-0 w-full lg:w-auto bg-[#0B1020] lg:bg-transparent border-b border-white/10 lg:border-0 px-5 py-4 lg:p-0 shadow-xl shadow-black/30 lg:shadow-none"
+          >
+            <nav>
+              <ul
+                class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-8"
+              >
+                <li>
+                  <a
+                    href="#"
+                    class="block py-2.5 lg:py-0 hover:text-[#8291FF] transition-colors"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="block py-2.5 lg:py-0 hover:text-[#8291FF] transition-colors"
+                    >Services</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="block py-2.5 lg:py-0 hover:text-[#8291FF] transition-colors"
+                    >About</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="block py-2.5 lg:py-0 hover:text-[#8291FF] transition-colors"
+                    >Our Trainers</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="block py-2.5 lg:py-0 hover:text-[#8291FF] transition-colors"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <!-- header-center -->
+          <div class="header-right flex items-center gap-3">
+            <button
+              class="group bg-gradient-to-br from-[#5267F5] to-[#9865F5] px-4 py-2.5 text-sm sm:px-6 sm:py-3 sm:text-base rounded-xl text-white font-semibold transition duration-300 hover:shadow-xl hover:shadow-[#5267F5]/25 hover:translate-y-[-2px] hover:scale-[1.02]"
+            >
+              sign up
+              <i
+                class="fa-solid fa-arrow-right ml-2 text-sm group-hover:translate-x-0.5 transition-transform"
+              ></i>
+            </button>
+
+            <!-- menu icon: visible only on mobile/tablet -->
+            <button
+              id="menu-btn"
+              type="button"
+              aria-label="Toggle menu"
+              aria-expanded="false"
+              aria-controls="mobile-menu"
+              class="menu-btn lg:hidden size-11 rounded-xl bg-[#151C33] border border-white/10 text-white flex items-center justify-center hover:border-[#5267F5] transition-colors duration-300"
+            >
+              <i class="fa-solid fa-bars text-lg"></i></button
+            ><!-- menu-btn -->
+          </div>
+          <!-- header-right -->
+        </div>
+        <!-- header-parent -->
+      </div>
+      <!-- header-container -->
+    </header>
+
+    <!-- main section -->
+    <main>
+      <section
+        class="lg:min-h-screen pt-28 pb-16 md:pt-32 md:pb-20 px-5 lg:px-5 flex items-center"
+      >
+        <div class="hero-container max-w-7xl mx-auto w-full">
+          <div
+            class="hero-parent w-full pt-2 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center"
+          >
+            <div class="hero-left-content space-y-5 md:space-y-6">
+              <h2
+                class="text-4xl sm:text-5xl xl:text-6xl text-white font-extrabold leading-[1.15]"
+              >
+                Build Your
+                <span
+                  class="bg-gradient-to-r from-[#5267F5] to-[#9865F5] bg-clip-text text-transparent"
+                  >strength</span
+                >
+                Transform Your
+                <span
+                  class="bg-gradient-to-r from-[#5267F5] to-[#9865F5] bg-clip-text text-transparent"
+                  >Life</span
+                >
+              </h2>
+
+              <p class="text-sm md:text-base text-[#A5AEC4] leading-7 max-w-xl">
+                Discover a healthier, stronger you with personalized training,
+                expert guidance, and wellness programs designed around your
+                goals.
+              </p>
+              <div class="hero-left-content-features">
+                <ul
+                  class="hero-features flex flex-wrap gap-x-5 gap-y-3 text-sm text-[#D0D5E3]"
+                >
+                  <li class="flex items-center gap-2">
+                    <i
+                      class="fa-solid fa-circle-check text-[#5267F5] text-base"
+                    ></i>
+
+                    Expert Trainers
+                  </li>
+
+                  <li class="flex items-center gap-2">
+                    <i
+                      class="fa-solid fa-circle-check text-[#5267F5] text-base"
+                    ></i>
+
+                    Personalized Programs
+                  </li>
+
+                  <li class="flex items-center gap-2">
+                    <i
+                      class="fa-solid fa-circle-check text-[#5267F5] text-base"
+                    ></i>
+
+                    Wellness Support
+                  </li>
+                </ul>
+              </div>
+              <!-- hero-left-content-features -->
+              <div class="flex flex-wrap gap-3 md:gap-4 pt-2">
+                <button
+                  class="bg-gradient-to-br from-[#5267F5] to-[#9865F5] px-6 py-3 text-sm md:text-base rounded-xl text-white font-semibold transition duration-300 hover:shadow-xl hover:shadow-[#5267F5]/25 hover:translate-y-[-2px] hover:scale-[1.02]"
+                >
+                  Get Started
+                  <i class="fa-solid fa-arrow-right ml-2"></i>
+                </button>
+                <button
+                  class="border-2 border-white/15 text-white hover:bg-white/10 hover:text-white px-6 py-3 text-sm md:text-base rounded-xl font-semibold hover:border-[#5267F5]/60 transition-all duration-300"
+                >
+                  Explore Services
+                </button>
+              </div>
+            </div>
+            <!-- hero-left-content -->
+
+            <div class="hero-right relative mt-5 mb-8 lg:mt-0 lg:mb-0">
+              <div
+                class="dashboard bg-gradient-to-br from-[#080B1A]/15 via-[#11132D]/30 to-[#24134A]/15 relative min-h-[300px] md:min-h-[400px] rounded-3xl overflow-hidden shadow-2xl shadow-[#5267F5]/20 p-4 md:p-6"
+              >
+                <div
+                  class="absolute top-8 right-8 size-20 md:size-28 rounded-full bg-white/5"
+                ></div>
+
+                <div
+                  class="absolute bottom-10 left-8 size-24 md:size-36 rounded-full bg-white/5"
+                ></div>
+
+                <div
+                  class="dashboard-content relative z-10 h-full flex flex-col justify-between gap-5"
+                >
+                  <div
+                    class="dashboard-img w-full rounded-2xl overflow-hidden p-3 md:p-5"
+                  >
+                    <img
+                      src="images/Fittens-Dashboard.png"
+                      alt="Fitness progress dashboard"
+                      class="w-full h-[240px] md:h-[320px]"
+                    />
+                  </div>
+                </div>
+                <!-- dashboard-content -->
+              </div>
+              <!-- dashboard -->
+              <div
+                class="absolute -bottom-7 left-4 md:-left-8 z-20 bg-[#151C33] border border-white/10 p-3 md:p-4 rounded-2xl shadow-2xl flex items-center gap-3"
+              >
+                <div
+                  class="size-12 rounded-full bg-[#5267F5]/20 flex items-center justify-center"
+                >
+                  <i class="fa-solid fa-users text-[#8291FF] text-xl"></i>
+                </div>
+
+                <div>
+                  <p class="text-xs md:text-sm text-[#A5AEC4]">Happy Members</p>
+
+                  <p class="text-xl font-bold text-white">500+</p>
+                </div>
+              </div>
+            </div>
+            <!-- hero-right -->
+          </div>
+          <!-- hero-parent -->
+        </div>
+        <!-- hero-container -->
+      </section>
+    </main>
+    <!-- Services Section -->
+    <section
+      id="services"
+      class="services bg-[#0B1020] px-5 lg:px-8 py-24 relative overflow-hidden"
+    >
+      <div
+        class="services-glow absolute top-0 left-1/2 -translate-x-1/2 w-96 h-96 bg-[#5267F5]/5 blur-3xl rounded-full pointer-events-none"
+      ></div>
+      <!-- services-glow -->
+
+      <div class="services-container max-w-7xl mx-auto relative z-10">
+        <div class="services-parent">
+          <div class="services-header text-center mb-16 space-y-5">
+            <span
+              class="services-badge inline-block px-4 py-2 rounded-full bg-[#5267F5]/10 border border-[#5267F5]/20 text-[#A9B4FF] text-sm font-semibold tracking-wide"
+            >
+              WHAT WE OFFER </span
+            ><!-- services-badge -->
+
+            <h2
+              class="services-title text-3xl sm:text-4xl md:text-5xl font-extrabold text-white"
+            >
+              Our Fitness
+              <span
+                class="bg-gradient-to-r from-[#5267F5] to-[#9865F5] bg-clip-text text-transparent"
+                >Services</span
+              >
+            </h2>
+            <!-- services-title -->
+
+            <p
+              class="services-description text-[#A5AEC4] text-base md:text-lg max-w-2xl mx-auto leading-8"
+            >
+              Everything you need to build a stronger body, a healthier mind,
+              and a lifestyle that keeps you moving.
+            </p>
+            <!-- services-description -->
+
+            <div
+              class="services-line w-20 h-1.5 bg-gradient-to-r from-[#5267F5] to-[#9865F5] rounded-full mx-auto"
+            ></div>
+            <!-- services-line -->
+          </div>
+          <!-- services-header -->
+
+          <div
+            class="services-cards grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8"
+          >
+            <!-- Card 1 -->
+            <div
+              class="service-card group bg-[#151C33] border border-white/10 rounded-3xl p-8 hover:border-[#5267F5] hover:shadow-[0_20px_60px_rgba(82,103,245,0.15)] hover:-translate-y-2 transition-all duration-500 ease-in-out"
+            >
+              <div
+                class="service-card-icon w-20 h-20 rounded-2xl bg-[#5267F5]/15 flex items-center justify-center mb-7 group-hover:bg-[#5267F5] transition-all duration-500"
+              >
+                <i
+                  class="fa-solid fa-dumbbell text-3xl text-[#8291FF] group-hover:text-white transition-colors duration-500"
+                ></i>
+              </div>
+              <!-- service-card-icon -->
+
+              <h2 class="service-card-title text-2xl font-bold text-white mb-4">
+                Personal Training
+              </h2>
+
+              <p class="service-card-text text-[#A5AEC4] leading-7 mb-6">
+                Train smarter with personalized workouts and expert guidance
+                tailored to your fitness level and goals.
+              </p>
+
+              <ul class="service-card-features space-y-4">
+                <li class="flex items-center gap-3 text-[#C9D0E0]">
+                  <i
+                    class="fa-solid fa-check text-[#8291FF] group-hover:text-[#5267F5] transition-colors duration-300"
+                  ></i>
+                  Customized Workout Plans
+                </li>
+                <li class="flex items-center gap-3 text-[#C9D0E0]">
+                  <i
+                    class="fa-solid fa-check text-[#8291FF] group-hover:text-[#5267F5] transition-colors duration-300"
+                  ></i>
+                  One-on-One Coaching
+                </li>
+                <li class="flex items-center gap-3 text-[#C9D0E0]">
+                  <i
+                    class="fa-solid fa-check text-[#8291FF] group-hover:text-[#5267F5] transition-colors duration-300"
+                  ></i>
+                  Progress Tracking
+                </li>
+              </ul>
+              <!-- service-card-features -->
+
+              <a
+                href="#contact"
+                class="service-card-link flex items-center gap-2 mt-8 text-[#8291FF] font-semibold group-hover:text-white transition-colors duration-300"
+              >
+                Learn More
+                <i
+                  class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform duration-300"
+                ></i> </a
+              ><!-- service-card-link -->
+            </div>
+            <!-- service-card 1 -->
+
+            <!-- Card 2 -->
+            <div
+              class="service-card group bg-[#151C33] border border-white/10 rounded-3xl p-8 hover:border-[#9865F5] hover:shadow-[0_20px_60px_rgba(152,101,245,0.15)] hover:-translate-y-2 transition-all duration-500 ease-in-out"
+            >
+              <div
+                class="service-card-icon w-20 h-20 rounded-2xl bg-[#9865F5]/15 flex items-center justify-center mb-7 group-hover:bg-[#9865F5] transition-all duration-500"
+              >
+                <i
+                  class="fa-solid fa-spa text-3xl text-[#B99AFF] group-hover:text-white transition-colors duration-500"
+                ></i>
+              </div>
+              <!-- service-card-icon -->
+
+              <h2 class="service-card-title text-2xl font-bold text-white mb-4">
+                Yoga &amp; Wellness
+              </h2>
+
+              <p class="service-card-text text-[#A5AEC4] leading-7 mb-6">
+                Restore balance, improve flexibility, and reconnect with
+                yourself through mindful movement and relaxation.
+              </p>
+
+              <ul class="service-card-features space-y-4">
+                <li class="flex items-center gap-3 text-[#C9D0E0]">
+                  <i
+                    class="fa-solid fa-check text-[#B99AFF] group-hover:text-[#9865F5] transition-colors duration-300"
+                  ></i>
+                  Guided Yoga Sessions
+                </li>
+                <li class="flex items-center gap-3 text-[#C9D0E0]">
+                  <i
+                    class="fa-solid fa-check text-[#B99AFF] group-hover:text-[#9865F5] transition-colors duration-300"
+                  ></i>
+                  Stress &amp; Relaxation
+                </li>
+                <li class="flex items-center gap-3 text-[#C9D0E0]">
+                  <i
+                    class="fa-solid fa-check text-[#B99AFF] group-hover:text-[#9865F5] transition-colors duration-300"
+                  ></i>
+                  Mind-Body Balance
+                </li>
+              </ul>
+              <!-- service-card-features -->
+
+              <a
+                href="#contact"
+                class="service-card-link flex items-center gap-2 mt-8 text-[#B99AFF] font-semibold group-hover:text-white transition-colors duration-300"
+              >
+                Learn More
+                <i
+                  class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform duration-300"
+                ></i> </a
+              ><!-- service-card-link -->
+            </div>
+            <!-- service-card 2 -->
+
+            <!-- Card 3 -->
+            <div
+              class="service-card group bg-[#151C33] border border-white/10 rounded-3xl p-8 hover:border-[#22D3EE] hover:shadow-[0_20px_60px_rgba(34,211,238,0.15)] hover:-translate-y-2 transition-all duration-500 ease-in-out md:col-span-2 xl:col-span-1"
+            >
+              <div
+                class="service-card-icon w-20 h-20 rounded-2xl bg-[#22D3EE]/15 flex items-center justify-center mb-7 group-hover:bg-[#22D3EE] transition-all duration-500"
+              >
+                <i
+                  class="fa-solid fa-apple-whole text-3xl text-[#67E8F9] group-hover:text-[#0B1020] transition-colors duration-500"
+                ></i>
+              </div>
+              <!-- service-card-icon -->
+
+              <h2 class="service-card-title text-2xl font-bold text-white mb-4">
+                Nutrition Coaching
+              </h2>
+
+              <p class="service-card-text text-[#A5AEC4] leading-7 mb-6">
+                Fuel your body with balanced nutrition and practical guidance
+                that supports your training and everyday health.
+              </p>
+
+              <ul class="service-card-features space-y-4">
+                <li class="flex items-center gap-3 text-[#C9D0E0]">
+                  <i
+                    class="fa-solid fa-check text-[#67E8F9] group-hover:text-[#22D3EE] transition-colors duration-300"
+                  ></i>
+                  Personalized Meal Plans
+                </li>
+                <li class="flex items-center gap-3 text-[#C9D0E0]">
+                  <i
+                    class="fa-solid fa-check text-[#67E8F9] group-hover:text-[#22D3EE] transition-colors duration-300"
+                  ></i>
+                  Healthy Eating Guidance
+                </li>
+                <li class="flex items-center gap-3 text-[#C9D0E0]">
+                  <i
+                    class="fa-solid fa-check text-[#67E8F9] group-hover:text-[#22D3EE] transition-colors duration-300"
+                  ></i>
+                  Sustainable Lifestyle Habits
+                </li>
+              </ul>
+              <!-- service-card-features -->
+
+              <a
+                href="#contact"
+                class="service-card-link flex items-center gap-2 mt-8 text-[#67E8F9] font-semibold group-hover:text-white transition-colors duration-300"
+              >
+                Learn More
+                <i
+                  class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform duration-300"
+                ></i> </a
+              ><!-- service-card-link -->
+            </div>
+            <!-- service-card 3 -->
+          </div>
+          <!-- services-cards -->
+        </div>
+        <!-- services-parent -->
+      </div>
+      <!-- services-container -->
+    </section>
+    <!-- services -->
+    <!-- ///////////////////////////////////////////////////////// -->
+    <section
+      id="stats"
+      class="stats relative overflow-hidden bg-gradient-to-br from-[#263D91] via-[#2A2560] to-[#642A87] px-5 lg:px-8 py-20"
+    >
+      <div
+        class="stats-circle-1 absolute -top-16 -left-16 w-52 h-52 rounded-full border border-white/10 bg-white/5 pointer-events-none"
+      ></div>
+      <!--/stats-circle-1-->
+      <div
+        class="stats-circle-2 absolute -bottom-24 -right-12 w-72 h-72 rounded-full border border-white/10 bg-white/5 pointer-events-none"
+      ></div>
+      <!--/stats-circle-2-->
+
+      <div class="stats-container max-w-7xl mx-auto relative z-10">
+        <div
+          class="stats-parent grid grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-6"
+        >
+          <!-- stat 1 -->
+          <div class="stat-box text-center">
+            <div
+              class="stat-icon size-12 mx-auto rounded-xl bg-white/10 border border-white/15 flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-users text-lg text-[#A9B4FF]"></i>
+            </div>
+            <!--/stat-icon-->
+            <h2
+              class="stat-number text-4xl md:text-5xl font-extrabold text-white mb-2"
+            >
+              500<span class="text-[#A9B4FF]">+</span>
+            </h2>
+            <!--/stat-number-->
+            <p class="stat-label text-[#C9D0E0] text-base font-medium">
+              Happy Members
+            </p>
+          </div>
+          <!--/stat-box-->
+
+          <!-- stat 2 -->
+          <div class="stat-box text-center">
+            <div
+              class="stat-icon size-12 mx-auto rounded-xl bg-white/10 border border-white/15 flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-dumbbell text-lg text-[#A9B4FF]"></i>
+            </div>
+            <!--/stat-icon-->
+            <h2
+              class="stat-number text-4xl md:text-5xl font-extrabold text-white mb-2"
+            >
+              1000<span class="text-[#A9B4FF]">+</span>
+            </h2>
+            <!--/stat-number-->
+            <p class="stat-label text-[#C9D0E0] text-base font-medium">
+              Training Sessions
+            </p>
+          </div>
+          <!--/stat-box-->
+
+          <!-- stat 3 -->
+          <div class="stat-box text-center">
+            <div
+              class="stat-icon size-12 mx-auto rounded-xl bg-white/10 border border-white/15 flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-bullseye text-lg text-[#A9B4FF]"></i>
+            </div>
+            <!--/stat-icon-->
+            <h2
+              class="stat-number text-4xl md:text-5xl font-extrabold text-white mb-2"
+            >
+              50<span class="text-[#A9B4FF]">+</span>
+            </h2>
+            <!--/stat-number-->
+            <p class="stat-label text-[#C9D0E0] text-base font-medium">
+              Training Programs
+            </p>
+          </div>
+          <!--/stat-box-->
+
+          <!-- stat 4 -->
+          <div class="stat-box text-center">
+            <div
+              class="stat-icon size-12 mx-auto rounded-xl bg-white/10 border border-white/15 flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-trophy text-lg text-[#A9B4FF]"></i>
+            </div>
+            <!--/stat-icon-->
+            <h2
+              class="stat-number text-4xl md:text-5xl font-extrabold text-white mb-2"
+            >
+              10<span class="text-[#A9B4FF]">+</span>
+            </h2>
+            <!--/stat-number-->
+            <p class="stat-label text-[#C9D0E0] text-base font-medium">
+              Years of Experience
+            </p>
+          </div>
+          <!--/stat-box-->
+        </div>
+        <!--/stats-parent-->
+      </div>
+      <!--/stats-container-->
+    </section>
+    <!--/stats-->
+    <!-- //// //////////-->
+
+    <section
+      id="trainers"
+      class="trainers bg-[#0B1020] px-5 lg:px-8 py-24 relative overflow-hidden"
+    >
+      <div
+        class="trainers-glow-1 absolute top-20 right-0 w-72 h-72 bg-[#9865F5]/5 blur-3xl rounded-full pointer-events-none"
+      ></div>
+      <!--/trainers-glow-1-->
+      <div
+        class="trainers-glow-2 absolute bottom-0 left-0 w-72 h-72 bg-[#5267F5]/5 blur-3xl rounded-full pointer-events-none"
+      ></div>
+      <!--/trainers-glow-2-->
+
+      <div class="trainers-container max-w-7xl mx-auto relative z-10">
+        <div class="trainers-parent">
+          <div class="trainers-header text-center mb-16 space-y-5">
+            <span
+              class="trainers-badge inline-block px-4 py-2 rounded-full bg-[#5267F5]/10 border border-[#5267F5]/20 text-[#A9B4FF] text-sm font-semibold tracking-wide"
+            >
+              MEET OUR TEAM </span
+            ><!--/trainers-badge-->
+
+            <h2
+              class="trainers-title text-3xl sm:text-4xl md:text-5xl font-extrabold text-white"
+            >
+              Meet Our
+              <span
+                class="bg-gradient-to-r from-[#5267F5] to-[#9865F5] bg-clip-text text-transparent"
+                >Trainers</span
+              >
+            </h2>
+            <!--/trainers-title-->
+
+            <p
+              class="trainers-description text-[#A5AEC4] text-base md:text-lg max-w-2xl mx-auto leading-8"
+            >
+              Meet the experts behind your fitness journey. Our team is here to
+              help you reach your goals.
+            </p>
+            <!--/trainers-description-->
+
+            <div
+              class="trainers-line w-20 h-1.5 bg-gradient-to-r from-[#5267F5] to-[#9865F5] rounded-full mx-auto"
+            ></div>
+            <!--/trainers-line-->
+          </div>
+          <!--/trainers-header-->
+
+          <div
+            class="trainers-cards grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-7"
+          >
+            <!-- card 1: blue to violet -->
+            <div
+              class="trainer-card group bg-[#151C33] border border-white/10 rounded-3xl overflow-hidden hover:border-[#5267F5] hover:shadow-[0_20px_50px_rgba(82,103,245,0.15)] hover:-translate-y-2 transition-all duration-500"
+            >
+              <div
+                class="trainer-card-img relative h-64 overflow-hidden bg-gradient-to-br from-[#5267F5] to-[#9865F5]"
+              >
+                <div
+                  class="trainer-card-avatar absolute inset-0 flex items-center justify-center group-hover:scale-110 transition-transform duration-700"
+                >
+                  <i class="fa-solid fa-circle-user text-white text-8xl"></i>
+                </div>
+                <!--/trainer-card-avatar-->
+
+                <div
+                  class="trainer-card-overlay absolute inset-0 bg-gradient-to-t from-[#0B1020]/90 via-[#0B1020]/50 to-[#5267F5]/20 backdrop-blur-[2px] flex items-center justify-center gap-3 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                >
+                  <a
+                    href="#"
+                    aria-label="Facebook"
+                    class="size-11 rounded-full bg-white/10 border border-white/25 text-white flex items-center justify-center translate-y-4 group-hover:translate-y-0 hover:bg-[#5267F5] hover:border-[#5267F5] transition-all duration-500"
+                  >
+                    <i class="fa-brands fa-facebook-f"></i>
+                  </a>
+                  <a
+                    href="#"
+                    aria-label="Twitter"
+                    class="size-11 rounded-full bg-white/10 border border-white/25 text-white flex items-center justify-center translate-y-4 group-hover:translate-y-0 hover:bg-[#5267F5] hover:border-[#5267F5] transition-all duration-500 delay-75"
+                  >
+                    <i class="fa-brands fa-x-twitter"></i>
+                  </a>
+                  <a
+                    href="#"
+                    aria-label="LinkedIn"
+                    class="size-11 rounded-full bg-white/10 border border-white/25 text-white flex items-center justify-center translate-y-4 group-hover:translate-y-0 hover:bg-[#5267F5] hover:border-[#5267F5] transition-all duration-500 delay-150"
+                  >
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                </div>
+                <!--/trainer-card-overlay-->
+              </div>
+              <!--/trainer-card-img-->
+
+              <div class="trainer-card-info p-6 text-center">
+                <h2 class="trainer-card-name text-xl font-bold text-white mb-2">
+                  Ahmed Mohamed
+                </h2>
+                <p
+                  class="trainer-card-role text-[#8291FF] font-medium text-sm mb-4"
+                >
+                  Personal Trainer
+                </p>
+                <p class="trainer-card-text text-[#A5AEC4] text-sm leading-6">
+                  Helping you build strength and achieve your personal fitness
+                  goals.
+                </p>
+                <div
+                  class="trainer-card-line w-10 h-1 bg-[#5267F5] rounded-full mx-auto mt-5 group-hover:w-20 transition-all duration-500"
+                ></div>
+                <!--/trainer-card-line-->
+              </div>
+              <!--/trainer-card-info-->
+            </div>
+            <!--/trainer-card-->
+
+            <!-- card 2: violet to blue -->
+            <div
+              class="trainer-card group bg-[#151C33] border border-white/10 rounded-3xl overflow-hidden hover:border-[#9865F5] hover:shadow-[0_20px_50px_rgba(152,101,245,0.15)] hover:-translate-y-2 transition-all duration-500"
+            >
+              <div
+                class="trainer-card-img relative h-64 overflow-hidden bg-gradient-to-br from-[#9865F5] to-[#5267F5]"
+              >
+                <div
+                  class="trainer-card-avatar absolute inset-0 flex items-center justify-center group-hover:scale-110 transition-transform duration-700"
+                >
+                  <i class="fa-solid fa-circle-user text-white text-8xl"></i>
+                </div>
+                <!--/trainer-card-avatar-->
+
+                <div
+                  class="trainer-card-overlay absolute inset-0 bg-gradient-to-t from-[#0B1020]/90 via-[#0B1020]/50 to-[#9865F5]/20 backdrop-blur-[2px] flex items-center justify-center gap-3 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                >
+                  <a
+                    href="#"
+                    aria-label="Facebook"
+                    class="size-11 rounded-full bg-white/10 border border-white/25 text-white flex items-center justify-center translate-y-4 group-hover:translate-y-0 hover:bg-[#9865F5] hover:border-[#9865F5] transition-all duration-500"
+                  >
+                    <i class="fa-brands fa-facebook-f"></i>
+                  </a>
+                  <a
+                    href="#"
+                    aria-label="Twitter"
+                    class="size-11 rounded-full bg-white/10 border border-white/25 text-white flex items-center justify-center translate-y-4 group-hover:translate-y-0 hover:bg-[#9865F5] hover:border-[#9865F5] transition-all duration-500 delay-75"
+                  >
+                    <i class="fa-brands fa-x-twitter"></i>
+                  </a>
+                  <a
+                    href="#"
+                    aria-label="LinkedIn"
+                    class="size-11 rounded-full bg-white/10 border border-white/25 text-white flex items-center justify-center translate-y-4 group-hover:translate-y-0 hover:bg-[#9865F5] hover:border-[#9865F5] transition-all duration-500 delay-150"
+                  >
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                </div>
+                <!--/trainer-card-overlay-->
+              </div>
+              <!--/trainer-card-img-->
+
+              <div class="trainer-card-info p-6 text-center">
+                <h2 class="trainer-card-name text-xl font-bold text-white mb-2">
+                  Sara Ahmed
+                </h2>
+                <p
+                  class="trainer-card-role text-[#B99AFF] font-medium text-sm mb-4"
+                >
+                  Yoga Instructor
+                </p>
+                <p class="trainer-card-text text-[#A5AEC4] text-sm leading-6">
+                  Inspiring balance, flexibility, and a healthier mind and body.
+                </p>
+                <div
+                  class="trainer-card-line w-10 h-1 bg-[#9865F5] rounded-full mx-auto mt-5 group-hover:w-20 transition-all duration-500"
+                ></div>
+                <!--/trainer-card-line-->
+              </div>
+              <!--/trainer-card-info-->
+            </div>
+            <!--/trainer-card-->
+
+            <!-- card 3: cyan to blue -->
+            <div
+              class="trainer-card group bg-[#151C33] border border-white/10 rounded-3xl overflow-hidden hover:border-[#22D3EE] hover:shadow-[0_20px_50px_rgba(34,211,238,0.15)] hover:-translate-y-2 transition-all duration-500"
+            >
+              <div
+                class="trainer-card-img relative h-64 overflow-hidden bg-gradient-to-br from-[#22D3EE] to-[#5267F5]"
+              >
+                <div
+                  class="trainer-card-avatar absolute inset-0 flex items-center justify-center group-hover:scale-110 transition-transform duration-700"
+                >
+                  <i class="fa-solid fa-circle-user text-white text-8xl"></i>
+                </div>
+                <!--/trainer-card-avatar-->
+
+                <div
+                  class="trainer-card-overlay absolute inset-0 bg-gradient-to-t from-[#0B1020]/90 via-[#0B1020]/50 to-[#22D3EE]/20 backdrop-blur-[2px] flex items-center justify-center gap-3 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                >
+                  <a
+                    href="#"
+                    aria-label="Facebook"
+                    class="size-11 rounded-full bg-white/10 border border-white/25 text-white flex items-center justify-center translate-y-4 group-hover:translate-y-0 hover:bg-[#22D3EE] hover:border-[#22D3EE] hover:text-[#0B1020] transition-all duration-500"
+                  >
+                    <i class="fa-brands fa-facebook-f"></i>
+                  </a>
+                  <a
+                    href="#"
+                    aria-label="Twitter"
+                    class="size-11 rounded-full bg-white/10 border border-white/25 text-white flex items-center justify-center translate-y-4 group-hover:translate-y-0 hover:bg-[#22D3EE] hover:border-[#22D3EE] hover:text-[#0B1020] transition-all duration-500 delay-75"
+                  >
+                    <i class="fa-brands fa-x-twitter"></i>
+                  </a>
+                  <a
+                    href="#"
+                    aria-label="LinkedIn"
+                    class="size-11 rounded-full bg-white/10 border border-white/25 text-white flex items-center justify-center translate-y-4 group-hover:translate-y-0 hover:bg-[#22D3EE] hover:border-[#22D3EE] hover:text-[#0B1020] transition-all duration-500 delay-150"
+                  >
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                </div>
+                <!--/trainer-card-overlay-->
+              </div>
+              <!--/trainer-card-img-->
+
+              <div class="trainer-card-info p-6 text-center">
+                <h2 class="trainer-card-name text-xl font-bold text-white mb-2">
+                  Mohamed Ali
+                </h2>
+                <p
+                  class="trainer-card-role text-[#67E8F9] font-medium text-sm mb-4"
+                >
+                  Strength Coach
+                </p>
+                <p class="trainer-card-text text-[#A5AEC4] text-sm leading-6">
+                  Focused on building power, endurance, and overall performance.
+                </p>
+                <div
+                  class="trainer-card-line w-10 h-1 bg-[#22D3EE] rounded-full mx-auto mt-5 group-hover:w-20 transition-all duration-500"
+                ></div>
+                <!--/trainer-card-line-->
+              </div>
+              <!--/trainer-card-info-->
+            </div>
+            <!--/trainer-card-->
+
+            <!-- card 4: blue to cyan -->
+            <div
+              class="trainer-card group bg-[#151C33] border border-white/10 rounded-3xl overflow-hidden hover:border-[#5267F5] hover:shadow-[0_20px_50px_rgba(82,103,245,0.15)] hover:-translate-y-2 transition-all duration-500"
+            >
+              <div
+                class="trainer-card-img relative h-64 overflow-hidden bg-gradient-to-br from-[#5267F5] to-[#22D3EE]"
+              >
+                <div
+                  class="trainer-card-avatar absolute inset-0 flex items-center justify-center group-hover:scale-110 transition-transform duration-700"
+                >
+                  <i class="fa-solid fa-circle-user text-white text-8xl"></i>
+                </div>
+                <!--/trainer-card-avatar-->
+
+                <div
+                  class="trainer-card-overlay absolute inset-0 bg-gradient-to-t from-[#0B1020]/90 via-[#0B1020]/50 to-[#5267F5]/20 backdrop-blur-[2px] flex items-center justify-center gap-3 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                >
+                  <a
+                    href="#"
+                    aria-label="Facebook"
+                    class="size-11 rounded-full bg-white/10 border border-white/25 text-white flex items-center justify-center translate-y-4 group-hover:translate-y-0 hover:bg-[#5267F5] hover:border-[#5267F5] transition-all duration-500"
+                  >
+                    <i class="fa-brands fa-facebook-f"></i>
+                  </a>
+                  <a
+                    href="#"
+                    aria-label="Twitter"
+                    class="size-11 rounded-full bg-white/10 border border-white/25 text-white flex items-center justify-center translate-y-4 group-hover:translate-y-0 hover:bg-[#5267F5] hover:border-[#5267F5] transition-all duration-500 delay-75"
+                  >
+                    <i class="fa-brands fa-x-twitter"></i>
+                  </a>
+                  <a
+                    href="#"
+                    aria-label="LinkedIn"
+                    class="size-11 rounded-full bg-white/10 border border-white/25 text-white flex items-center justify-center translate-y-4 group-hover:translate-y-0 hover:bg-[#5267F5] hover:border-[#5267F5] transition-all duration-500 delay-150"
+                  >
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                </div>
+                <!--/trainer-card-overlay-->
+              </div>
+              <!--/trainer-card-img-->
+
+              <div class="trainer-card-info p-6 text-center">
+                <h2 class="trainer-card-name text-xl font-bold text-white mb-2">
+                  Noura Khaled
+                </h2>
+                <p
+                  class="trainer-card-role text-[#8291FF] font-medium text-sm mb-4"
+                >
+                  Nutrition Coach
+                </p>
+                <p class="trainer-card-text text-[#A5AEC4] text-sm leading-6">
+                  Guiding you toward balanced nutrition and healthy lifestyle
+                  habits.
+                </p>
+                <div
+                  class="trainer-card-line w-10 h-1 bg-[#5267F5] rounded-full mx-auto mt-5 group-hover:w-20 transition-all duration-500"
+                ></div>
+                <!--/trainer-card-line-->
+              </div>
+              <!--/trainer-card-info-->
+            </div>
+            <!--/trainer-card-->
+          </div>
+          <!--/trainers-cards-->
+        </div>
+        <!--/trainers-parent-->
+      </div>
+      <!--/trainers-container-->
+    </section>
+    <!--/trainers-->
+    <section
+      id="contact"
+      class="contact relative overflow-hidden bg-[#0B1020] px-5 lg:px-8 py-24"
+    >
+      <div
+        class="contact-glow-1 absolute top-10 left-0 w-72 h-72 bg-[#5267F5]/10 blur-3xl rounded-full pointer-events-none"
+      ></div>
+      <!--/contact-glow-1-->
+      <div
+        class="contact-glow-2 absolute bottom-0 right-0 w-80 h-80 bg-[#9865F5]/10 blur-3xl rounded-full pointer-events-none"
+      ></div>
+      <!--/contact-glow-2-->
+
+      <div class="contact-container max-w-7xl mx-auto relative z-10">
+        <div class="contact-parent">
+          <div class="contact-header text-center mb-16 space-y-5">
+            <span
+              class="contact-badge inline-block px-4 py-2 rounded-full bg-[#5267F5]/10 border border-[#5267F5]/20 text-[#A9B4FF] text-sm font-semibold tracking-wide"
+            >
+              GET IN TOUCH </span
+            ><!--/contact-badge-->
+
+            <h2
+              class="contact-title text-3xl sm:text-4xl md:text-5xl font-extrabold text-white"
+            >
+              Start Your Fitness
+              <span
+                class="bg-gradient-to-r from-[#5267F5] to-[#9865F5] bg-clip-text text-transparent"
+                >Journey</span
+              >
+            </h2>
+            <!--/contact-title-->
+
+            <p
+              class="contact-description text-[#A5AEC4] text-base md:text-lg max-w-2xl mx-auto leading-8"
+            >
+              Have questions or ready to get started? We'd love to hear from
+              you. Let's build a healthier you together.
+            </p>
+            <!--/contact-description-->
+
+            <div
+              class="contact-line w-20 h-1.5 bg-gradient-to-r from-[#5267F5] to-[#9865F5] rounded-full mx-auto"
+            ></div>
+            <!--/contact-line-->
+          </div>
+          <!--/contact-header-->
+
+          <div class="contact-grid grid grid-cols-1 lg:grid-cols-2 gap-10">
+            <div
+              class="contact-form bg-[#151C33] border border-white/10 rounded-3xl p-6 md:p-10 hover:border-[#5267F5]/40 transition-colors duration-500"
+            >
+              <h2 class="contact-form-title text-2xl font-bold text-white mb-8">
+                Send Us a Message
+              </h2>
+
+              <form
+                action="#"
+                method="post"
+                class="contact-form-fields space-y-5"
+              >
+                <input
+                  type="text"
+                  name="fullName"
+                  placeholder="Full Name"
+                  required
+                  class="contact-input w-full px-5 py-4 bg-[#222C45] border border-white/10 rounded-xl text-white placeholder:text-[#8490AA] outline-none focus:border-[#5267F5] focus:ring-2 focus:ring-[#5267F5]/20 transition-all duration-300"
+                />
+
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Email Address"
+                  required
+                  class="contact-input w-full px-5 py-4 bg-[#222C45] border border-white/10 rounded-xl text-white placeholder:text-[#8490AA] outline-none focus:border-[#5267F5] focus:ring-2 focus:ring-[#5267F5]/20 transition-all duration-300"
+                />
+
+                <textarea
+                  name="message"
+                  rows="6"
+                  placeholder="Your message..."
+                  required
+                  class="contact-textarea w-full px-5 py-4 bg-[#222C45] border border-white/10 rounded-xl text-white placeholder:text-[#8490AA] outline-none focus:border-[#5267F5] focus:ring-2 focus:ring-[#5267F5]/20 transition-all duration-300 resize-y"
+                ></textarea>
+
+                <button
+                  type="submit"
+                  class="contact-btn w-full py-4 bg-gradient-to-r from-[#5267F5] to-[#7655E8] text-white font-bold rounded-xl shadow-lg shadow-[#5267F5]/20 hover:shadow-xl hover:shadow-[#5267F5]/30 hover:scale-[1.02] transition-all duration-300"
+                >
+                  Send Message
+                  <i class="fa-solid fa-paper-plane ml-2"></i></button
+                ><!--/contact-btn-->
+              </form>
+              <!--/contact-form-fields-->
+            </div>
+            <!--/contact-form-->
+
+            <div class="contact-side flex flex-col gap-8">
+              <div class="contact-info space-y-8">
+                <h2
+                  class="contact-info-title text-2xl font-bold text-white mb-8"
+                >
+                  Contact Information
+                </h2>
+
+                <div class="contact-info-item flex items-center gap-5 group">
+                  <div
+                    class="contact-info-icon w-14 h-14 shrink-0 rounded-xl bg-[#5267F5]/15 border border-[#5267F5]/20 flex items-center justify-center group-hover:bg-[#5267F5] transition-all duration-300"
+                  >
+                    <i
+                      class="fa-solid fa-location-dot text-xl text-[#8291FF] group-hover:text-white"
+                    ></i>
+                  </div>
+                  <!--/contact-info-icon-->
+                  <div class="contact-info-text">
+                    <p class="text-[#A5AEC4] text-sm mb-1">Address</p>
+                    <p class="text-white font-semibold">Cairo, Egypt</p>
+                  </div>
+                  <!--/contact-info-text-->
+                </div>
+                <!--/contact-info-item-->
+
+                <div class="contact-info-item flex items-center gap-5 group">
+                  <div
+                    class="contact-info-icon w-14 h-14 shrink-0 rounded-xl bg-[#9865F5]/15 border border-[#9865F5]/20 flex items-center justify-center group-hover:bg-[#9865F5] transition-all duration-300"
+                  >
+                    <i
+                      class="fa-solid fa-phone text-xl text-[#B99AFF] group-hover:text-white"
+                    ></i>
+                  </div>
+                  <!--/contact-info-icon-->
+                  <div class="contact-info-text">
+                    <p class="text-[#A5AEC4] text-sm mb-1">Phone</p>
+                    <p class="text-white font-semibold">+20 123 456 7890</p>
+                  </div>
+                  <!--/contact-info-text-->
+                </div>
+                <!--/contact-info-item-->
+
+                <div class="contact-info-item flex items-center gap-5 group">
+                  <div
+                    class="contact-info-icon w-14 h-14 shrink-0 rounded-xl bg-[#22D3EE]/15 border border-[#22D3EE]/20 flex items-center justify-center group-hover:bg-[#22D3EE] transition-all duration-300"
+                  >
+                    <i
+                      class="fa-solid fa-envelope text-xl text-[#67E8F9] group-hover:text-[#0B1020]"
+                    ></i>
+                  </div>
+                  <!--/contact-info-icon-->
+                  <div class="contact-info-text">
+                    <p class="text-[#A5AEC4] text-sm mb-1">Email</p>
+                    <p class="text-white font-semibold">info@fitspace.com</p>
+                  </div>
+                  <!--/contact-info-text-->
+                </div>
+                <!--/contact-info-item-->
+              </div>
+              <!--/contact-info-->
+
+              <div
+                class="contact-map relative flex-1 min-h-64 rounded-3xl overflow-hidden bg-gradient-to-br from-[#263D91] via-[#4935A0] to-[#642A87] flex items-center justify-center cursor-default"
+              >
+                <div
+                  class="contact-map-circle-1 absolute -top-16 -left-16 w-52 h-52 rounded-full border border-white/10 bg-white/5"
+                ></div>
+                <!--/contact-map-circle-1-->
+                <div
+                  class="contact-map-circle-2 absolute -bottom-20 -right-10 w-64 h-64 rounded-full border border-white/10 bg-white/5"
+                ></div>
+                <!--/contact-map-circle-2-->
+
+                <div
+                  class="contact-map-content relative z-10 text-center space-y-4 p-6"
+                >
+                  <div
+                    class="contact-map-icon w-16 h-16 mx-auto rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center"
+                  >
+                    <i
+                      class="fa-solid fa-map-location-dot text-3xl text-white"
+                    ></i>
+                  </div>
+                  <!--/contact-map-icon-->
+                  <h2 class="text-2xl font-bold text-white">Find FitSpace</h2>
+                  <p class="text-white/70">Cairo, Egypt</p>
+                </div>
+                <!--/contact-map-content-->
+              </div>
+              <!--/contact-map-->
+            </div>
+            <!--/contact-side-->
+          </div>
+          <!--/contact-grid-->
+        </div>
+        <!--/contact-parent-->
+      </div>
+      <!--/contact-container-->
+    </section>
+    <!--/contact-->
+
+    <footer
+      class="footer bg-[#080D1A] border-t border-white/10 px-5 lg:px-8 pt-14 pb-7"
+    >
+      <div class="footer-container max-w-7xl mx-auto">
+        <div class="footer-parent">
+          <div
+            class="footer-main grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12"
+          >
+            <div class="footer-brand space-y-5">
+              <a href="#" class="footer-logo inline-flex items-center gap-3">
+                <div
+                  class="footer-logo-icon w-10 h-10 rounded-xl bg-gradient-to-br from-[#5267F5] to-[#9865F5] flex items-center justify-center"
+                >
+                  <i class="fa-solid fa-dumbbell text-white text-lg"></i>
+                </div>
+                <!--/footer-logo-icon-->
+                <span
+                  class="footer-logo-text text-2xl font-extrabold text-white"
+                >
+                  Fit<span class="text-[#8291FF]">Space</span> </span
+                ><!--/footer-logo-text--> </a
+              ><!--/footer-logo-->
+
+              <p
+                class="footer-brand-text text-[#A5AEC4] text-sm leading-7 max-w-xs"
+              >
+                Your journey to a stronger body and healthier lifestyle starts
+                here. Move better. Feel stronger. Live healthier.
+              </p>
+              <!--/footer-brand-text-->
+            </div>
+            <!--/footer-brand-->
+
+            <div class="footer-links">
+              <h2 class="footer-title text-white text-lg font-bold mb-6">
+                Quick Links
+              </h2>
+              <ul class="footer-list space-y-4 text-[#A5AEC4] text-sm">
+                <li>
+                  <a
+                    href="#"
+                    class="hover:text-[#8291FF] transition-colors duration-300"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#services"
+                    class="hover:text-[#8291FF] transition-colors duration-300"
+                    >Our Services</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#about"
+                    class="hover:text-[#8291FF] transition-colors duration-300"
+                    >About Us</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#trainers"
+                    class="hover:text-[#8291FF] transition-colors duration-300"
+                    >Our Trainers</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#contact"
+                    class="hover:text-[#8291FF] transition-colors duration-300"
+                    >Contact Us</a
+                  >
+                </li>
+              </ul>
+              <!--/footer-list-->
+            </div>
+            <!--/footer-links-->
+
+            <div class="footer-services">
+              <h2 class="footer-title text-white text-lg font-bold mb-6">
+                Our Services
+              </h2>
+              <ul class="footer-list space-y-4 text-[#A5AEC4] text-sm">
+                <li>
+                  <a
+                    href="#services"
+                    class="hover:text-[#8291FF] transition-colors duration-300"
+                    >Personal Training</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#services"
+                    class="hover:text-[#8291FF] transition-colors duration-300"
+                    >Yoga &amp; Wellness</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#services"
+                    class="hover:text-[#8291FF] transition-colors duration-300"
+                    >Nutrition Coaching</a
+                  >
+                </li>
+              </ul>
+              <!--/footer-list-->
+            </div>
+            <!--/footer-services-->
+
+            <div class="footer-social">
+              <h2 class="footer-title text-white text-lg font-bold mb-6">
+                Follow Us
+              </h2>
+              <p
+                class="footer-social-text text-[#A5AEC4] text-sm leading-7 mb-5"
+              >
+                Stay connected and follow us for fitness tips and updates.
+              </p>
+              <!--/footer-social-text-->
+
+              <div class="footer-social-icons flex items-center gap-3">
+                <a
+                  href="#"
+                  aria-label="Facebook"
+                  class="w-11 h-11 rounded-xl bg-[#151C33] border border-white/10 flex items-center justify-center text-[#A5AEC4] hover:bg-[#5267F5] hover:text-white hover:border-[#5267F5] hover:-translate-y-1 transition-all duration-300"
+                >
+                  <i class="fa-brands fa-facebook-f text-lg"></i>
+                </a>
+                <a
+                  href="#"
+                  aria-label="Instagram"
+                  class="w-11 h-11 rounded-xl bg-[#151C33] border border-white/10 flex items-center justify-center text-[#A5AEC4] hover:bg-[#9865F5] hover:text-white hover:border-[#9865F5] hover:-translate-y-1 transition-all duration-300"
+                >
+                  <i class="fa-brands fa-instagram text-lg"></i>
+                </a>
+                <a
+                  href="#"
+                  aria-label="Twitter"
+                  class="w-11 h-11 rounded-xl bg-[#151C33] border border-white/10 flex items-center justify-center text-[#A5AEC4] hover:bg-[#22D3EE] hover:text-[#0B1020] hover:border-[#22D3EE] hover:-translate-y-1 transition-all duration-300"
+                >
+                  <i class="fa-brands fa-x-twitter text-lg"></i>
+                </a>
+                <a
+                  href="#"
+                  aria-label="LinkedIn"
+                  class="w-11 h-11 rounded-xl bg-[#151C33] border border-white/10 flex items-center justify-center text-[#A5AEC4] hover:bg-[#5267F5] hover:text-white hover:border-[#5267F5] hover:-translate-y-1 transition-all duration-300"
+                >
+                  <i class="fa-brands fa-linkedin-in text-lg"></i>
+                </a>
+              </div>
+              <!--/footer-social-icons-->
+            </div>
+            <!--/footer-social-->
+          </div>
+          <!--/footer-main-->
+
+          <div class="footer-bottom border-t border-white/10 pt-7">
+            <p class="footer-copyright text-[#8490AA] text-sm text-center">
+              &copy; 2026 FitSpace. All rights reserved.
+            </p>
+            <!--/footer-copyright-->
+          </div>
+          <!--/footer-bottom-->
+        </div>
+        <!--/footer-parent-->
+      </div>
+      <!--/footer-container-->
+    </footer>
+    <!--/footer-->
+  </body>
+</html>
